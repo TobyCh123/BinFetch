@@ -1,0 +1,20 @@
+{
+    "bins": [
+        {
+            "type": "Food",
+            "collectionDate": "07/12/2026"
+        },
+        {
+            "type": "Recycling",
+            "collectionDate": "07/12/2026"
+        },
+        {
+            "type": "Rubbish",
+            "collectionDate": "14/12/2026"
+        },
+        {
+            "type": "Garden",
+            "collectionDate": "15/12/2026"
+        }
+    ]
+}
